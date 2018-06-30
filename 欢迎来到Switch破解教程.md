@@ -10,6 +10,6 @@
 4. 可传输数据的USB type C数据一条。
 
 ## 准备工作
-1.
+1. 下载 [Hekate-SDFilesV41.zip](https://github.com/tumGER/SDFilesSwitch/releases/download/v4.1/Hekate-SDFilesV41.zip)
 2.
 3.
