@@ -7,7 +7,9 @@
 3. 短接工具。如短接器（可在本页面底部购买），回形针，金属片，金属扳手等。
 4. 可传输数据的USB type C数据一条。
 
-## 准备工作
-1. 下载 [Hekate-SDFilesV41.zip](https://github.com/tumGER/SDFilesSwitch/releases/download/v4.1/Hekate-SDFilesV41.zip)
-2.
-3.
+## 准备文件
+1.  [Hekate-SDFilesV41.zip](https://github.com/tumGER/SDFilesSwitch/releases/download/v4.1/Hekate-SDFilesV41.zip)
+2.  [Hekate_ctcaer_2.3.bin](https://github.com/CTCaer/hekate/releases/download/v2.3/hekate_ctcaer_2.3.bin)
+3.  [TegraRcmGUI_v2.1_portable.zip](https://github.com/eliboa/TegraRcmGUI/releases/download/2.1/TegraRcmGUI_v2.1_portable.zip)
+
+
